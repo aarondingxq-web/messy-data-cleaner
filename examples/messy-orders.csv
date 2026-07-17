@@ -1,0 +1,5 @@
+Customer Name,Phone,Order Date,Amount,Status
+"  Ada   Lovelace ","+1 (555) 123-4567",2026/07/01,"$1,299.50"," Paid "
+Ada Lovelace,+15551234567,2026-07-01,1299.50,Paid
+Grace Hopper,12,not-a-date,unknown,Pending
+Linus Torvalds,+358 40 123 4567,2026.07.03,"€800",Paid
